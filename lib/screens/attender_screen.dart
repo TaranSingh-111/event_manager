@@ -210,7 +210,7 @@ class _OverviewWidget extends StatelessWidget {
         count: organiser.events.length,
         color: Colors.purple.shade100,
         icon: Icons.person,
-        iconColor: Colors.grey,
+        iconColor: Colors.black,
       )),
     );
   }

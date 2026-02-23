@@ -233,7 +233,7 @@ class _OverviewWidget extends StatelessWidget {
             count: organiser.events.length,
             color: Colors.purple.shade100,
             icon: Icons.person,
-            iconColor: Colors.grey,
+            iconColor: Colors.black,
           ),
         ),
         const SizedBox(width: 16,),
@@ -243,7 +243,7 @@ class _OverviewWidget extends StatelessWidget {
             count: admin.attenders.length,
             color: Colors.blue.shade100,
             icon: Icons.person,
-            iconColor: Colors.grey,
+            iconColor: Colors.black,
           ),
         )
       ],
@@ -298,14 +298,14 @@ class _StatCard extends StatelessWidget {
               style: const TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,
-                color: Colors.white,
+                color: Colors.black,
               )
           ),
           Text(
             title,
             style: TextStyle(
                 fontSize: 14,
-                color: Colors.grey.shade600
+                color: Colors.black
             ),
           )
         ],
